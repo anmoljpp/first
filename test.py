@@ -16,3 +16,7 @@ data = pd.read_csv("dataset.csv")
 # print(data.fillna("clear", limit = 1))
 # name column replace with unknown
 print(data["name"].fillna("unknown"))
+
+# completing task 2 
+# print(data["name"].fillna("unknown", inplace = True))
+
