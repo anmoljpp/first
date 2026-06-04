@@ -17,6 +17,4 @@ data = pd.read_csv("dataset.csv")
 # name column replace with unknown
 print(data["name"].fillna("unknown"))
 
-# completing task 2 
-# print(data["name"].fillna("unknown", inplace = True))
-
+ijsoijsjdfoijfoifjsofjsoisdjfsdoifjsdoisjfojsdfoij
